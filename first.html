@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Astro Insights</title>
+  <link rel="stylesheet" href="first.css">
+</head>
+<body>
+  <div class="container">
+    <img src="./icon.png" alt="Astrology Icon" class="astro-icon" />
+    
+    <h1>Astro Insights</h1>
+    <form id="astroForm" autocomplete="off">
+      <label for="fname">First Name</label>
+      <input type="text" id="fname" name="fname" required>
+
+      <label for="sname">Surname</label>
+      <input type="text" id="sname" name="sname" required>
+
+      <label for="gender">Gender</label>
+      <select id="gender" name="gender" required>
+        <option value="">Choose...</option>
+        <option value="Male">Male</option>
+        <option value="Female">Female</option>
+        <option value="Other">Other</option>
+      </select>
+
+      <label for="dob">Date of Birth</label>
+      <input type="number" id="dob" name="dob" min="1" max="31" required>
+
+      <label for="mob">Month of Birth</label>
+      <select id="mob" name="mob" required>
+        <option value="">Choose...</option>
+        <option value="1">January</option>
+        <option value="2">February</option>
+        <option value="3">March</option>
+        <option value="4">April</option>
+        <option value="5">May</option>
+        <option value="6">June</option>
+        <option value="7">July</option>
+        <option value="8">August</option>
+        <option value="9">September</option>
+        <option value="10">October</option>
+        <option value="11">November</option>
+        <option value="12">December</option>
+      </select>
+
+      <label for="yob">Year of Birth</label>
+      <input type="number" id="yob" name="yob" min="1900" max="2025" required>
+
+      <button type="submit">Reveal Astrological Insights</button>
+    </form>
+    <div class="result" id="result"></div>
+  </div>
+  <script src="first.js"></script>
+</body>
+</html>
